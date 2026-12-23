@@ -1,7 +1,7 @@
 ## Hi there, I'm Joana Cardoso 👋
 
-I'm currently in my third and last year of my bachelor's degree in Computer Science and Engineering at Instituto Superior Técnico- Lisbon, Portugal.
+I hold a Bachelor's degree in Computer Science and Engineering from Instituto Superior Técnico, Lisbon, where I'm currently pursuing my Master's degree.
 
-I have hands-on programming experience across multiple paradigms, including Python, C, C++, Java, Assembly, and R, among other languages and technologies.
+I'm particularly interested in cybersecurity and secure software development, with hands-on experience in distributed systems, computer networks, applied cryptography and full-stack development.
 
 In here, you can find some projects i have developed!
